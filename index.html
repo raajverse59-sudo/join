@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MarketEdge — Digital Work &amp; Updates | Telegram</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #05080b;
+    }
+    .emerald-glow-bg {
+      background:
+        radial-gradient(circle at 50% 10%, rgba(16, 185, 129, 0.16) 0%, rgba(16, 185, 129, 0.04) 38%, transparent 65%),
+        radial-gradient(circle at 50% 85%, rgba(139, 92, 246, 0.12) 0%, transparent 55%),
+        #060a0e;
+    }
+    .cta-emerald-btn {
+      background: linear-gradient(90deg, #10f09e 0%, #09d68a 55%, #06c27b 100%);
+      box-shadow: 0 10px 30px -6px rgba(16, 240, 158, 0.45);
+    }
+    .cta-emerald-btn:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+    }
+    .cta-emerald-btn:active {
+      transform: translateY(1px);
+    }
+    @keyframes tickerScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .ticker-track {
+      display: flex;
+      width: max-content;
+      animation: tickerScroll 18s linear infinite;
+    }
+    .ticker-track:hover {
+      animation-play-state: paused;
+    }
+    @keyframes toastIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-toast {
+      animation: toastIn 0.2s ease-out forwards;
+    }
+  </style>
+
+  <!-- =========================================================
+       META PIXEL BASE CODE (Connected to Pixel ID: 1581255587143253)
+       ========================================================= -->
+  <script>
+    window.META_PIXEL_ID = '1581255587143253';
+    window.TELEGRAM_USERNAME = 'Smartwork123452';
+    window.TELEGRAM_MESSAGE = "Yes I'm interested sir for work";
+
+    (function () {
+      try {
+        var saved = localStorage.getItem('tg_landing_pixel_id');
+        if (saved && /^\d{10,20}$/.test(saved)) {
+          window.META_PIXEL_ID = saved;
+        }
+      } catch (e) {}
+    })();
+
+    !(function (f, b, e, v, n, t, s) {
+      if (f.fbq) return;
+      n = f.fbq = function () {
+        n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+      };
+      if (!f._fbq) f._fbq = n;
+      n.push = n;
+      n.loaded = !0;
+      n.version = '2.0';
+      n.queue = [];
+      t = b.createElement(e);
+      t.async = !0;
+      t.src = v;
+      s = b.getElementsByTagName(e)[0];
+      if (s && s.parentNode) s.parentNode.insertBefore(t, s);
+    })(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+
+    fbq('init', window.META_PIXEL_ID);
+  </script>
+</head>
+<body class="min-h-screen text-slate-100 antialiased overflow-x-hidden flex flex-col items-center justify-center bg-[#030507]">
+  <!-- Meta Pixel Noscript Fallback -->
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1581255587143253&ev=PageView&noscript=1" alt="" />
+  </noscript>
+
+  <!-- ================= MAIN MOBILE-FIRST CONTAINER ================= -->
+  <div class="relative w-full min-h-screen sm:min-h-0 sm:my-5 sm:max-w-[430px] sm:rounded-[30px] sm:border sm:border-white/10 sm:shadow-2xl emerald-glow-bg overflow-hidden flex flex-col justify-between">
+
+    <!-- Top Live Market Ticker Bar -->
+    <div class="w-full border-b border-white/10 bg-[#0b1015]/90 py-2 overflow-hidden text-[11px] font-semibold tracking-wide">
+      <div class="ticker-track gap-6 px-4">
+        <div class="flex items-center gap-6 shrink-0">
+          <span class="text-emerald-400">NIFTY 24,812 ▲ 0.62%</span>
+          <span class="text-rose-400">SENSEX 81,240 ▼ 0.14%</span>
+          <span class="text-emerald-400">BANKNIFTY 53,190 ▲ 0.48%</span>
+        </div>
+        <div class="flex items-center gap-6 shrink-0" aria-hidden="true">
+          <span class="text-emerald-400">NIFTY 24,812 ▲ 0.62%</span>
+          <span class="text-rose-400">SENSEX 81,240 ▼ 0.14%</span>
+          <span class="text-emerald-400">BANKNIFTY 53,190 ▲ 0.48%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Body Content -->
+    <div class="flex-1 flex flex-col items-center text-center px-5 pt-6 pb-5">
+
+      <!-- Subtle Pixel Debugger Trigger (Top Right) -->
+      <div class="w-full flex justify-end mb-2">
+        <button id="topPixelBtn" type="button"
+          class="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-950/60 px-2.5 py-1 text-[10px] font-semibold text-emerald-300 hover:bg-emerald-900/60 transition">
+          <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          Pixel: <span id="topEventCount">0</span>
+        </button>
+      </div>
+
+      <!-- Center Logo Icon Box -->
+      <a id="logoTelegramBtn"
+        href="https://t.me/Smartwork123452?text=Yes%20I%27m%20interested%20sir%20for%20work"
+        target="_blank" rel="noopener noreferrer"
+        aria-label="MarketEdge Telegram"
+        class="flex h-16 w-16 items-center justify-center rounded-2xl border border-emerald-500/25 bg-[#0d1616] shadow-lg shadow-emerald-950/50 hover:scale-105 transition">
+        <svg class="h-8 w-8" viewBox="0 0 32 32" fill="none">
+          <defs>
+            <linearGradient id="chartGrad" x1="4" y1="24" x2="28" y2="8" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#10b981"/>
+              <stop offset="60%" stop-color="#34d399"/>
+              <stop offset="100%" stop-color="#a855f7"/>
+            </linearGradient>
+          </defs>
+          <path d="M5 22 L12 15 L17 19 L27 9" stroke="url(#chartGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21 9 H27 V15" stroke="#a855f7" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+      <!-- Brand Title -->
+      <h1 class="mt-4 text-3xl font-extrabold tracking-tight text-white">
+        Market<span class="text-[#10e898]">Edge</span>
+      </h1>
+      <p class="mt-1 text-[11px] font-semibold tracking-[0.22em] text-slate-400 uppercase">
+        DIGITAL WORK &amp; TRAINING
+      </p>
+
+      <!-- Active Status Pill -->
+      <div class="mt-4 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-950/60 px-3.5 py-1 text-[11px] font-bold tracking-wider text-emerald-300">
+        <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        CHANNEL ACTIVE NOW
+      </div>
+
+      <!-- Main Headline -->
+      <h2 class="mt-5 text-[1.45rem] leading-snug font-extrabold text-white max-w-[340px]">
+        Learn &amp; start <span class="text-[#a855f7]">digital tasks from home —</span> join now
+      </h2>
+
+      <!-- Subtext -->
+      <p class="mt-2.5 text-sm text-slate-400 leading-relaxed max-w-[330px]">
+        Simple daily tasks, free onboarding on Telegram. No spam, no hidden charges.
+      </p>
+
+      <!-- 2x2 Feature Cards Grid (User-click only -> Safe for Browsers & Ads) -->
+      <div class="mt-6 grid grid-cols-2 gap-3 w-full">
+        <a href="https://t.me/Smartwork123452?text=Yes%20I%27m%20interested%20sir%20for%20work"
+          target="_blank" rel="noopener noreferrer" data-card="Zero Joining Fee"
+          class="feature-card-btn rounded-2xl border border-white/10 bg-[#0d1318] p-4 flex flex-col items-center justify-center gap-2 hover:border-emerald-500/40 hover:bg-[#111a20] active:scale-[0.98] transition">
+          <span class="text-2xl">💰</span>
+          <span class="text-xs font-bold text-white">Zero Joining Fee</span>
+        </a>
+
+        <a href="https://t.me/Smartwork123452?text=Yes%20I%27m%20interested%20sir%20for%20work"
+          target="_blank" rel="noopener noreferrer" data-card="Daily Task"
+          class="feature-card-btn rounded-2xl border border-white/10 bg-[#0d1318] p-4 flex flex-col items-center justify-center gap-2 hover:border-emerald-500/40 hover:bg-[#111a20] active:scale-[0.98] transition">
+          <span class="text-2xl">📋</span>
+          <span class="text-xs font-bold text-white">Daily Task</span>
+        </a>
+
+        <a href="https://t.me/Smartwork123452?text=Yes%20I%27m%20interested%20sir%20for%20work"
+          target="_blank" rel="noopener noreferrer" data-card="Instant Setup"
+          class="feature-card-btn rounded-2xl border border-white/10 bg-[#0d1318] p-4 flex flex-col items-center justify-center gap-2 hover:border-emerald-500/40 hover:bg-[#111a20] active:scale-[0.98] transition">
+          <span class="text-2xl">⚡</span>
+          <span class="text-xs font-bold text-white">Instant Setup</span>
+        </a>
+
+        <a href="https://t.me/Smartwork123452?text=Yes%20I%27m%20interested%20sir%20for%20work"
+          target="_blank" rel="noopener noreferrer" data-card="Direct Support"
+          class="feature-card-btn rounded-2xl border border-white/10 bg-[#0d1318] p-4 flex flex-col items-center justify-center gap-2 hover:border-emerald-500/40 hover:bg-[#111a20] active:scale-[0.98] transition">
+          <span class="text-2xl">🔐</span>
+          <span class="text-xs font-bold text-white">Direct Support</span>
+        </a>
+      </div>
+
+      <!-- 3-Column Stats Bar -->
+      <div class="mt-3.5 grid grid-cols-3 w-full rounded-2xl border border-white/10 bg-[#0d1318] py-3.5 px-2 divide-x divide-white/10">
+        <div>
+          <div class="text-lg font-extrabold text-[#10e898]">5K+</div>
+          <div class="text-[10px] font-semibold tracking-wider text-slate-400 uppercase">MEMBERS</div>
+        </div>
+        <div>
+          <div class="text-lg font-extrabold text-[#10e898]">100%</div>
+          <div class="text-[10px] font-semibold tracking-wider text-slate-400 uppercase">FREE</div>
+        </div>
+        <div>
+          <div class="text-lg font-extrabold text-[#10e898]">24/7</div>
+          <div class="text-[10px] font-semibold tracking-wider text-slate-400 uppercase">UPDATES</div>
+        </div>
+      </div>
+
+      <!-- Primary Bright Emerald CTA Button -->
+      <a id="mainTelegramBtn"
+        href="https://t.me/Smartwork123452?text=Yes%20I%27m%20interested%20sir%20for%20work"
+        target="_blank" rel="noopener noreferrer"
+        class="cta-emerald-btn mt-4 flex w-full items-center justify-center gap-2.5 rounded-full py-4 px-6 text-base font-extrabold text-[#04120c] transition-all duration-200">
+        <svg class="h-5 w-5 text-[#04120c]" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M21.94 3.45a1.25 1.25 0 0 0-1.3-.18L2.63 10.65a1.25 1.25 0 0 0 .08 2.34l4.53 1.48 1.72 5.45a1.1 1.1 0 0 0 1.84.42l2.54-2.54 4.65 3.43a1.25 1.25 0 0 0 1.96-.75l3-15.65a1.25 1.25 0 0 0-.99-1.38Zm-3.9 3.63-8.18 7.36a.75.75 0 0 0-.23.43l-.34 2.33-.99-3.13 9.74-6.99Z"/>
+        </svg>
+        <span>Join Telegram Channel</span>
+      </a>
+
+      <!-- Safe 3-Second Connection Ready Bar (No Forced Auto-Popup) -->
+      <div class="mt-3 w-full rounded-2xl border border-white/10 bg-[#0d1318] px-4 pt-3 pb-2.5">
+        <div class="flex items-center justify-between text-xs text-slate-300 mb-2">
+          <span id="countdownText" class="mx-auto font-medium">
+            Preparing Telegram link in <strong id="countdownSec" class="text-white">3s</strong>
+          </span>
+        </div>
+        <div class="h-1.5 w-full rounded-full bg-slate-800 overflow-hidden">
+          <div id="countdownBar" class="h-full rounded-full bg-gradient-to-r from-[#10f09e] to-[#8b5cf6] transition-all duration-1000" style="width: 100%;"></div>
+        </div>
+      </div>
+
+      <!-- Secondary Copy Auto-Msg Button -->
+      <button id="copyMsgBtn" type="button"
+        class="mt-3 inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-[11px] font-semibold text-slate-300 hover:bg-white/10 transition">
+        <span>📋 Copy Auto-Msg: "Yes I'm interested sir for work"</span>
+      </button>
+
+      <!-- Disclaimer Footer -->
+      <p class="mt-4 text-[11px] leading-relaxed text-slate-500 max-w-[350px]">
+        Joining the channel is free. Results and earnings from any task can vary and are not guaranteed. Please do your own research before proceeding.
+      </p>
+    </div>
+  </div>
+
+  <!-- ================= META PIXEL DEBUGGER DRAWER ================= -->
+  <div id="pixelDrawer" class="hidden fixed bottom-4 right-4 z-50 w-[calc(100vw-2rem)] max-w-xs rounded-2xl border border-white/15 bg-[#0d1318] shadow-2xl overflow-hidden text-slate-200">
+    <div class="flex items-center justify-between border-b border-white/10 bg-[#070b0e] px-4 py-2.5">
+      <div class="flex items-center gap-2">
+        <span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
+        <span class="text-xs font-bold text-white">Meta Pixel Connected</span>
+      </div>
+      <button id="closePixelDrawer" type="button" class="text-slate-400 hover:text-white text-sm font-bold px-1">✕</button>
+    </div>
+    <div class="p-3.5 space-y-2.5">
+      <div class="text-[11px] text-slate-400">
+        Pixel ID: <strong class="text-emerald-400 font-mono">1581255587143253</strong>
+      </div>
+      <div class="flex items-center justify-between">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Event Log</span>
+        <div class="flex gap-2">
+          <button id="testEventBtn" type="button" class="text-[11px] font-bold text-emerald-400 hover:underline">+ Test Lead</button>
+          <button id="clearLogBtn" type="button" class="text-[11px] font-semibold text-slate-400 hover:text-white">Clear</button>
+        </div>
+      </div>
+      <div id="pixelEventLog" class="max-h-40 overflow-y-auto space-y-1.5 rounded-xl bg-[#05080b] p-2 border border-white/10 text-[11px]"></div>
+    </div>
+  </div>
+
+  <!-- ================= TOAST CONTAINER ================= -->
+  <div id="toastContainer" class="fixed top-12 right-4 z-50 flex flex-col gap-2 max-w-[250px] w-full pointer-events-none"></div>
+
+  <script>
+    (function () {
+      var pixelEvents = [];
+      var secondsLeft = 3;
+      var timerInterval = null;
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function showToast(title, subtitle) {
+        var container = document.getElementById('toastContainer');
+        var el = document.createElement('div');
+        el.className = 'animate-toast pointer-events-auto rounded-xl border border-emerald-500/30 bg-[#0d1318]/95 px-3.5 py-2.5 shadow-xl backdrop-blur-md';
+        el.innerHTML =
+          '<div class="flex items-center gap-2 text-xs font-bold text-emerald-400">' +
+            '<span class="h-2 w-2 rounded-full bg-emerald-400"></span>' +
+            escapeHtml(title) +
+          '</div>' +
+          '<div class="mt-0.5 text-[11px] text-slate-300">' + escapeHtml(subtitle) + '</div>';
+        container.appendChild(el);
+        setTimeout(function () {
+          if (el.parentNode) el.parentNode.removeChild(el);
+        }, 2500);
+      }
+
+      function renderPixelLog() {
+        document.getElementById('topEventCount').textContent = pixelEvents.length;
+        var container = document.getElementById('pixelEventLog');
+        if (pixelEvents.length === 0) {
+          container.innerHTML = '<div class="text-slate-500 text-center py-3">No events yet.</div>';
+          return;
+        }
+        container.innerHTML = pixelEvents.slice(0, 15).map(function (ev) {
+          return (
+            '<div class="rounded-lg border border-white/10 bg-[#0d1318] p-2">' +
+              '<div class="flex items-center justify-between">' +
+                '<span class="font-bold text-emerald-400">' + escapeHtml(ev.name) + '</span>' +
+                '<span class="text-[10px] text-slate-500">' + escapeHtml(ev.time) + '</span>' +
+              '</div>' +
+              '<div class="mt-0.5 text-[10px] text-slate-400 font-mono break-all">' + escapeHtml(JSON.stringify(ev.params)) + '</div>' +
+            '</div>'
+          );
+        }).join('');
+      }
+
+      function trackMetaEvent(eventName, params) {
+        var payload = params || {};
+        if (typeof window.fbq === 'function') {
+          try {
+            window.fbq('track', eventName, payload);
+          } catch (e) {}
+        }
+        pixelEvents.unshift({
+          time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' }),
+          name: eventName,
+          params: payload
+        });
+        renderPixelLog();
+        showToast('Pixel: ' + eventName, 'ID ' + window.META_PIXEL_ID);
+      }
+
+      ['logoTelegramBtn', 'mainTelegramBtn'].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) {
+          el.addEventListener('click', function () {
+            trackMetaEvent('Contact', { destination: '@Smartwork123452', button: id });
+            trackMetaEvent('Lead', { content_name: 'MarketEdge Telegram Join', button: id });
+          });
+        }
+      });
+
+      document.querySelectorAll('.feature-card-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var cardName = btn.getAttribute('data-card');
+          trackMetaEvent('ViewContent', { content_name: cardName });
+          trackMetaEvent('Lead', { content_name: cardName, destination: '@Smartwork123452' });
+        });
+      });
+
+      document.getElementById('copyMsgBtn').addEventListener('click', function () {
+        var text = window.TELEGRAM_MESSAGE;
+        var copied = false;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).catch(function () {});
+          copied = true;
+        }
+        if (!copied) {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta);
+        }
+        trackMetaEvent('ViewContent', { action: 'copied_message' });
+        showToast('Message Copied!', '"' + text + '"');
+      });
+
+      function startReadyBar() {
+        if (timerInterval) clearInterval(timerInterval);
+        timerInterval = setInterval(function () {
+          secondsLeft -= 1;
+          var secEl = document.getElementById('countdownSec');
+          var barEl = document.getElementById('countdownBar');
+          if (secondsLeft <= 0) {
+            clearInterval(timerInterval);
+            if (barEl) barEl.style.width = '100%';
+            document.getElementById('countdownText').innerHTML =
+              '<span class="text-emerald-400 font-semibold">Ready! Tap "Join Telegram Channel" above</span>';
+            document.getElementById('mainTelegramBtn').classList.add('ring-2', 'ring-emerald-300');
+            return;
+          }
+          if (secEl) secEl.textContent = secondsLeft + 's';
+          if (barEl) barEl.style.width = Math.round(((3 - secondsLeft) / 3) * 100) + '%';
+        }, 1000);
+      }
+
+      document.getElementById('topPixelBtn').addEventListener('click', function () {
+        document.getElementById('pixelDrawer').classList.toggle('hidden');
+      });
+      document.getElementById('closePixelDrawer').addEventListener('click', function () {
+        document.getElementById('pixelDrawer').classList.add('hidden');
+      });
+      document.getElementById('testEventBtn').addEventListener('click', function () {
+        trackMetaEvent('Lead', { manual_test: true });
+      });
+      document.getElementById('clearLogBtn').addEventListener('click', function () {
+        pixelEvents = [];
+        renderPixelLog();
+      });
+
+      trackMetaEvent('PageView', { page_title: document.title });
+      startReadyBar();
+    })();
+  </script>
+</body>
+</html>
